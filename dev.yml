@@ -4,7 +4,7 @@ services:
   web:
     image: nginx:1.29-alpine
     ports:
-      - "8080:80"
+      - "18099:80"
 
     deploy:
       replicas: 1
