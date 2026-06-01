@@ -1,0 +1,12 @@
+version: "3.8"
+
+services:
+  web:
+    image: nginx:1.29-alpine
+    ports:
+      - "8080:80"
+
+    deploy:
+      replicas: 1
+      restart_policy:
+        condition: any
